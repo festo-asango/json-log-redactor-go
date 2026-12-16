@@ -1,0 +1,11 @@
+# Go build output
+/bin/
+*.exe
+*.test
+*.out
+coverage.txt
+
+# Editors and OS files
+.DS_Store
+.idea/
+.vscode/
